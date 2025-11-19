@@ -1,0 +1,101 @@
+$marrom-escuro: #4A2600;
+$verde-escuro: #2B4E0C;
+$verde-claro: #2D8F00;
+$creme: #E5B666;
+$marrom-claro: #9B5202;
+$vermelho-mais-escuro: #400007;
+$vermelho-escuro: #841B29;
+$vermelho-claro: #CB5261;
+$amarelo-claro: #D79A02;
+$amarelo-escuro: #B09223;
+$azul:#4A64CD;
+$azul-escuro: #05092e;
+ 
+@font-face {
+    font-family: 'Nighty';
+    src: url('../assets/fonts/Nighty.ttf') format('truetype'), url('../assets/fonts/Nighty.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+$titulos: 'Nighty', sans-serif;
+$subtitulo: 'Dirtyline 36Daysoftype 2022', serif;
+$paragrafo: "area-normal", sans-serif;
+$mainTipo: 'Kautiva-pro', sans-serif;
+
+@mixin respond($breakpoint) {
+    @if $breakpoint == phone {
+        @media only screen and (max-width: 37.5em) { @content };    //600px
+    }
+    @if $breakpoint == tab-port {
+        @media only screen and (max-width: 56.25em) { @content };     //900px
+    }
+    @if $breakpoint == tab-land {
+        @media only screen and (max-width: 75em) { @content };    //1200px
+    }
+    @if $breakpoint == big-desktop {
+        @media only screen and (min-width: 112.5em) { @content };    //1800
+    }
+}
+  
+* {
+    margin: 0;
+    padding: 0;
+}
+  
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+  
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+
+    @include respond(tab-port) {
+        font-size: 50%;
+    }
+    
+    @include respond(big-desktop) {
+        font-size: 75%; //1rem = 12, 12/16
+    }
+}
+
+::selection {
+    background-color: black;
+    color: $creme;
+}
+
+body {
+    background-color: white;
+    font-family: $paragrafo, sans-serif;
+    line-height: 1.6;
+    color: $marrom-escuro;
+    font-size: 1.6rem;
+}
+
+a {
+    color: $marrom-escuro;
+}
+
+h1 {
+    font-family: 'Nighty', cursive; // Usando Nighty para destaques especiais
+    letter-spacing: 0;
+    font-weight: 100;
+} 
+
+h2, h3, h4, h5, h6 {
+    font-family: $subtitulo;
+    font-weight: 100;
+    text-transform: lowercase;
+}
+  
+p, li {
+    font-family: $paragrafo;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    font-weight: 100;
+}

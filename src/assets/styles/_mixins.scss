@@ -1,0 +1,21 @@
+@mixin padding-lateral {
+    padding: 0 4rem;
+}
+
+@mixin padding-top {
+    padding-top: 20rem;
+}
+
+@mixin grid($coluns, $gap) {
+    display: grid;
+    grid-template-columns: repeat($coluns, 1fr);
+    grid-gap: $gap;
+
+    @include respond(tab-port) {
+        grid-template-columns: 1fr;
+    }
+}
+
+@mixin padding-bottom {
+    padding-bottom: 12rem;
+}

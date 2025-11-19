@@ -1,0 +1,30 @@
+.whatsappButton {
+    position: fixed;
+    right: 2.4rem;
+    bottom: 2.4rem;
+    width: 5.2rem;
+    height: 5.2rem;
+    border-radius: 50%;
+    background-color: $verde-claro;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1.2rem 2.4rem rgba(0, 0, 0, 0.15);
+    text-decoration: none;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+    z-index: 1000;
+
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 1.6rem 3.2rem rgba(0, 0, 0, 0.18);
+        background-color: darken($verde-claro, 4%);
+    }
+
+    @include respond(phone) {
+        right: 1.6rem;
+        bottom: 1.6rem;
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+}

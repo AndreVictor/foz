@@ -1,0 +1,69 @@
+.home {
+    height: 100vh;
+    position: relative;
+    background-color: $azul;
+
+    @include respond(tab-port) {
+        height: 150vh;
+    }
+
+    &__img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        padding: absolute;
+        top: 0;
+        left: 0;
+        z-index: 0;
+    }
+
+    &__logo {
+        width: 32rem;
+        fill: white;
+        
+
+        @include respond(tab-port) {
+            padding-top: 16rem;
+            width: 32rem;
+        }
+    }
+
+    &__headline {
+        font-size: 4.8rem;
+        line-height: 4.2rem;
+        margin-bottom: 4rem;
+        font-family: $mainTipo;
+        text-transform: uppercase;
+    }
+
+    &__content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+        align-items: center;
+        color: white;
+        height: 100%;
+        width: 100%;
+
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+
+        @include padding-lateral;
+
+        @include respond(tab-port) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__col2 p {
+        font-family: 'Kautiva-pro', sans-serif !important;
+        font-size: 3.6rem;
+        line-height: 4.6rem;
+
+        @include respond(tab-port) {
+            margin-bottom: 4rem;
+        }
+    }
+}

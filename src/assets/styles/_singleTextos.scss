@@ -1,0 +1,189 @@
+.singleTextos {
+    background-color: $creme;
+
+    &__header-content {
+        background-color: $verde-escuro;
+        @include padding-lateral;
+        @include padding-top;
+        padding-bottom: 2.4rem;
+
+        @include respond(tab-port) {
+            padding-top: 16rem;
+        }
+
+        @include respond(phone) {
+            padding: 12rem 2rem 2.4rem;
+        }
+    }
+
+    &__title {
+        font-family: $titulos;
+        text-transform: uppercase;
+        font-size: 6.4rem;
+        line-height: 4.8rem;
+        letter-spacing: .2rem;
+        color: $amarelo-claro;
+        padding-bottom: 2.4rem;
+        border-bottom: 1px solid $amarelo-claro;
+        width: 50%;
+        position: relative;
+        z-index: 1;
+
+        @include respond(tab-port) {
+            width: 100%;
+        }
+
+        @include respond(phone) {
+            font-size: 4rem;
+            line-height: 3.6rem;
+            letter-spacing: .1rem;
+        }
+    }
+
+    &__author {
+        display: flex;
+        gap: 2.4rem;
+        padding-top: 2.4rem;
+        align-items: flex-start;
+        width: 50%;
+        padding-bottom: 2.4rem;
+        position: relative;
+        z-index: 5;
+
+        @include respond(phone) {
+            width: 100%;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    &__author-photo {
+        flex: 0 0 16rem;
+        max-width: 16rem;
+
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 2rem;
+            object-fit: cover;
+            border: 2px solid $amarelo-claro;
+        }
+
+        @include respond(phone) {
+            max-width: 14rem;
+        }
+    }
+
+    &__author-details {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+
+    &__autoria {
+        font-size: 3.2rem;
+        text-transform: uppercase;
+        line-height: 2.8rem;
+        font-family: $mainTipo;
+        color: $amarelo-claro;
+        margin-bottom: 1.6rem;
+
+        @include respond(phone) {
+            font-size: 2.4rem;
+            line-height: 2.8rem;
+        }
+    }
+
+    &__bio {
+        color: $amarelo-claro;
+        line-height: 2.8rem;
+        padding-bottom: 2.4rem;
+        border-bottom: 1px solid $amarelo-claro;
+
+        @include respond(phone) {
+            line-height: 2.6rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    &__obras {
+        
+        color: $amarelo-claro;
+        padding: 2.4rem 0 0;
+        line-height: 2.8rem;
+        font-family: $paragrafo;
+
+        strong {
+            font-weight: 600;
+        }
+
+        @include respond(phone) {
+            font-size: 1.6rem;
+            line-height: 2.4rem;
+        }
+    }
+
+    &__body {
+        display: flex;
+        justify-content: center;
+        gap: 4rem;
+        padding: 2.4rem 0rem 10rem;
+
+        @include respond(tab-port) {
+            flex-direction: column;
+            padding: 4rem 2rem 8rem;
+        }
+    }
+
+    &__text {
+        padding: 4rem 24rem 4rem 4rem;
+        width: 60%;
+        flex: 1 1 60%;
+        
+        strong {
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 2rem;
+            margin-bottom: 1.6rem;   
+            line-height: 3.8rem !important;
+
+            @include respond(phone) {
+                font-size: 1.6rem;
+                line-height: 2.6rem !important;
+            }
+        }
+
+        img {
+            border-radius: 2rem;
+            width: 100%;
+            height: auto;
+            margin-bottom: 1.6rem;
+        }
+
+        @include respond(tab-port) {
+            width: 100%;
+        }
+
+        @include respond(phone) {
+            padding: 2.4rem;
+        }
+    }
+
+    &__share {
+        margin-right: 4rem;
+        flex: 0 0 26rem;
+        max-width: 28rem;
+        position: sticky;
+        top: 12rem;
+
+        @include respond(tab-port) {
+            position: static;
+            max-width: none;
+            flex: 1 1 auto;
+        }
+    }
+
+
+}

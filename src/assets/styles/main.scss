@@ -1,0 +1,30 @@
+@import 'base';
+@import 'mixins';
+@import 'butons';
+@import 'tipografia';
+
+// PAGES
+@import 'home';
+@import 'sobre';
+@import 'diretores';
+@import 'singleDiretor';
+@import 'noticias';
+@import 'singleNoticias';
+@import 'mostras';
+@import 'textos';
+@import 'podcast';
+@import 'singleMostras';
+@import 'singleFilmes';
+@import 'singleTextos';
+@import 'acoes';
+@import 'singleAcoes';
+@import 'singlePodcast';
+
+
+// COMPONENTS
+@import 'footer';
+@import 'header';
+@import 'filme';
+@import 'shareModule';
+@import 'loading';
+@import 'whatsappButton';

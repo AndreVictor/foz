@@ -1,0 +1,168 @@
+.header {
+    height: 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    transition: all .2s ease-in-out;
+    background-color: transparent;
+    
+
+    padding: 0 4rem;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 555555;
+
+    &__logo {
+        width: 9.6rem;
+        fill: white;
+
+        transition: all .2s ease-in-out;
+        position: relative;
+        z-index: 999999;
+
+        &--act {
+            fill: transparent;
+
+            @include respond(tab-port) {
+                fill: white;
+            }
+        }
+
+        &:hover {
+            fill: $vermelho-claro;
+        }
+    }
+    &__nav {
+        @include respond(tab-port) {
+            display: none;
+        }
+
+         &--act {
+            display: flex;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            
+            flex-direction: column;
+            align-items: flex-start;
+            height: 100vh;
+            background-color: $azul;
+            z-index: 999;
+
+            ul {
+                flex-direction: column;
+                justify-content: space-between;
+                padding: 16rem 4rem;
+            }
+
+            li a{
+                font-size: 4.2rem;
+                color: white;
+            }
+        }
+    }
+
+    &__menu-list {
+        display: flex;
+        gap: 4rem;
+    }
+
+    &__menu-item {
+        list-style: none;
+    }
+
+    &__menu-link {
+        text-decoration: none;
+        font-family: 'Kautiva-pro', sans-serif;
+        color: white;
+        font-size: 2.4rem;
+        text-transform: uppercase;
+        font-weight: 100;
+
+        position: relative;
+
+        transition: all .2s ease-in-out;
+
+        &::after {
+            content: '';
+            width: 0%;
+            height: .2rem;
+            background-color: white;
+            position: absolute;
+            left: 0;
+            bottom: -.2rem;
+
+            transition: all .2s ease-in-out;
+        }
+
+        &:hover {
+            color: $vermelho-claro;
+
+            &::after {
+                background-color: $vermelho-claro;
+                width: 100%;
+            }
+        }
+    }
+    &__mobile-btn {
+        width: 12rem;
+        height: 100%;
+        background-color: transparent;
+        border: none;
+        border-radius: 3rem;
+
+        position: relative;
+        top: -.2rem;
+        right: -1rem;
+        z-index: 999999;
+
+        &--act {
+            span {
+                height: 0;
+
+                &::after {
+                    top: 0;
+                    transform: rotate(-45deg);
+                }
+                &::before {
+                    top: 0;
+                    transform: rotate(45deg);
+                }
+            }
+        }
+    }
+
+    &__mobile-btn-icon {
+        position: absolute;
+        top: 40%;
+        width: 4rem;
+        height: 3px;
+        background-color: white;
+        right: 0%;
+        transform: translateX(-50%);
+
+        &::after {
+            content: "";
+            width: 100%;
+            height: 3px;
+            position: absolute;
+            top: 1.2rem;
+            left: 0;
+            background-color: white;
+        }
+        
+        &::before {
+            content: "";
+            width: 100%;
+            height: 3px;
+            position: absolute;
+            top: -1.2rem;
+            left: 0;
+            background-color: white;
+        }
+
+    }
+}

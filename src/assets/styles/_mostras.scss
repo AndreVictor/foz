@@ -1,0 +1,154 @@
+.mostras {
+    background-color: $azul-escuro;
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    @include padding-top;
+
+    &__header-text {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        z-index: 1;
+    }
+
+    &__headline {
+        font-size: 7.2rem;
+        line-height: 4.8rem;
+        margin-bottom: 4rem;
+        font-family: $titulos;
+        text-transform: uppercase;
+        color: white;
+    }
+
+    &__img-fundo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: relative;
+        z-index: 0;
+    }
+
+    &__img-1 {
+        position: absolute;
+        width: 60%;
+        top: -15rem;
+        left: 0rem;
+        z-index: 1;
+
+        @include respond(tab-port) {
+            width: 70%;
+        }
+    }
+
+    &__img-2 {
+        position: absolute;
+        width: 60%;
+        top: -20rem;
+        right: -5rem;
+        z-index: 1;
+
+        @include respond(tab-port) {
+            width: 70%;
+        }
+    }
+
+    &__card-box {
+        @include grid(3, 3.2rem);
+        @include padding-lateral;
+        position: relative;
+        z-index: 1;
+
+        @include respond(tab-port) {
+            @include padding-lateral;
+            flex-direction: column;
+        }
+    }
+
+    &__card {
+        color: white;
+        transition: all 0.2s ease-in-out;
+        text-decoration: none;
+        border: 2px solid white;
+        border-radius: 3rem;
+        padding: 1.6rem;
+
+
+        &:hover {
+            background-color: white;
+            color: $azul-escuro;
+            transform: scale(1.01);
+            border: 2px solid $azul-escuro;
+            
+            .mostras__card-data {
+                border-bottom: 2px solid $azul-escuro;
+            }
+
+            .mostras__card-title {
+                border-bottom: 2px solid $azul-escuro;
+            }
+        }
+    }
+
+    &__card-estreia {
+        font-family: $mainTipo;
+        font-size: 1.6rem;
+        letter-spacing: 1rem;
+    }
+
+    &__card-data {
+        margin-bottom: 1.6rem;
+
+        border-bottom: 2px solid white;
+
+        @include respond(tab-port) {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    &__card-info {
+        display: flex;
+        gap: 1.6rem;
+        margin-bottom: 1.6rem;
+
+        @include respond(tab-port) {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    &__card-dia, &__card-hora, &__card-semana {
+        font-family: $mainTipo;
+        text-transform: uppercase;
+        font-size: 2.4rem;
+    }
+
+    &__card-title {
+        font-family: $titulos;
+        text-transform: uppercase;
+        font-size: 6.4rem;
+        line-height: 4.2rem;
+
+        border-bottom: 2px solid white;
+        margin-bottom: 1.6rem;
+        padding-bottom: .8rem;
+    }
+
+    &__card-autoria {
+        font-family: $mainTipo;
+        font-size: 2.4rem;
+        line-height: 3.2rem;
+
+        @include respond(tab-port) {
+            flex-direction: column;
+        }
+    }
+
+    &__card-filme {
+        font-size: 1.6rem;
+        text-transform: uppercase;
+        letter-spacing: 1rem;   
+    }
+}

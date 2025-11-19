@@ -1,0 +1,52 @@
+@keyframes loading-animation {
+    from  {
+        opacity: 0;
+    } to {
+        opacity: 1;
+    }
+}
+
+.loading {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: $subtitulo !important;
+    font-size: 9.6rem;
+    text-transform: lowercase;
+    background-color: $azul;
+    color: white;
+
+    @include respond(tab-port) {
+        font-size:4.8rem;
+    }
+
+    &--error {
+        text-align: center;
+        background-color: $vermelho-claro;
+        p {
+            font-family: $mainTipo;
+            font-size: 4.8rem;
+        }
+
+        a {
+            color: white;
+        }
+    }
+
+    &__dot {
+        margin-left: 1.6rem;
+
+        &--1{
+            animation: .7s 0s infinite alternate loading-animation;
+        }
+
+        &--2{
+            animation: .7s .3s infinite alternate loading-animation;
+        }
+
+        &--3{
+            animation: .7s .6s infinite alternate loading-animation;
+        }
+    }
+}

@@ -1,0 +1,90 @@
+.btn {
+    background-color: transparent;
+    padding: .8rem 1.8rem .6rem 2.4rem;
+    border-radius: 2rem;
+    display: flex;
+    align-items: center;
+    width: max-content;
+    text-decoration: none;
+    transition: all .2s ease-in-out;
+    
+    p {
+        text-transform: uppercase;
+        font-size: 2.4rem;
+        padding-right: 2.4rem;
+        font-family: $mainTipo;
+    }
+
+    svg {
+        width: 3.2rem;
+    }
+
+    &--branco {
+        border: 1px solid white;
+        color: white;
+
+        svg {
+            fill: white;
+        }
+
+        &:hover {
+            background-color: white;
+            color: $azul;
+            border: 1px solid $azul;
+
+            svg {
+                fill: $azul;
+            }
+        }
+    }
+    
+    &--amarelo {
+        border: 1px solid $amarelo-claro;
+        color: $amarelo-claro;
+
+        svg {
+            fill: $amarelo-claro;
+        }
+
+        &:hover {
+            background-color: $amarelo-claro;
+            color: $vermelho-escuro;
+            border: 1px solid $vermelho-escuro;
+
+            svg {
+                fill: $vermelho-escuro;
+            }
+        }
+    }
+    
+    &--marrom {
+        border: 1px solid $marrom-escuro;
+        color: $marrom-escuro;
+
+        svg {
+            fill: $marrom-escuro;
+        }
+
+        &:hover {
+            background-color: $marrom-escuro;
+            color: $amarelo-claro;
+            border: 1px solid $amarelo-claro;
+
+            svg {
+                fill: $amarelo-claro;
+            }
+        }
+    }
+
+    &--small {
+        padding: .2rem 1.2rem 0rem 2rem;
+
+        svg {
+            width: 2.4rem;
+        }
+        
+        p {
+            font-size: 2rem;
+        }
+    }
+}

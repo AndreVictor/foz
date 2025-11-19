@@ -1,0 +1,327 @@
+.singleAcoes {
+    background-color: $vermelho-claro;
+    color: white;
+
+    &__img-header {
+        position: absolute;
+        top: -5rem;
+        right: -40rem;
+        z-index: 2;
+        transform: rotate(190deg);
+    }
+
+    &__hero {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+        min-height: 100vh;
+
+        @include respond(tab-port) {
+            grid-template-columns: 1fr;
+            min-height: auto;
+        }
+    }
+
+    &__hero-media {
+        position: relative;
+        min-height: 100vh;
+        overflow: hidden;
+        z-index: 1;
+
+        @include respond(tab-port) {
+            min-height: 60vh;
+        }
+
+        @include respond(phone) {
+            min-height: 40vh;
+        }
+    }
+
+    &__hero-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    &__hero-info {
+        background-color: $vermelho-claro;
+        padding: 10rem 8rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 2.4rem;
+        color: white;
+        position: relative;
+        z-index: 1;
+
+        @include respond(tab-port) {
+            padding: 6rem 4rem;
+        }
+
+        @include respond(phone) {
+            padding: 4rem 2.4rem;
+        }
+    }
+
+    &__type {
+        font-family: $mainTipo;
+        text-transform: uppercase;
+        letter-spacing: .4rem;
+        font-size: 1.4rem;
+        color: rgba(255, 255, 255, 0.78);
+        position: relative;
+        z-index: 2;
+    }
+
+    &__date {
+        font-family: $mainTipo;
+        text-transform: uppercase;
+        letter-spacing: .2rem;
+        font-size: 1.6rem;
+        color: rgba(255, 255, 255, 0.86);
+        position: relative;
+        z-index: 2;
+    }
+
+    &__meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.2rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    &__divider {
+        width: 100%;
+        height: 1px;
+        background-color: white;
+        position: relative;
+        z-index: 2;
+    }
+
+    &__title {
+        font-family: $titulos;
+        font-size: 7.2rem;
+        line-height: 6rem;
+        letter-spacing: .2rem;
+        text-transform: uppercase;
+        position: relative;
+        z-index: 2;
+
+        @include respond(tab-port) {
+            font-size: 5.6rem;
+            line-height: 4.8rem;
+        }
+
+        @include respond(phone) {
+            font-size: 4.2rem;
+            line-height: 3.8rem;
+            letter-spacing: .1rem;
+        }
+    }
+
+    &__partners {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2.8rem;
+        margin-top: -1.6rem;
+        margin-left: -2rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    &__partner {
+        max-height: 12rem;
+        filter: brightness(0) invert(1);
+        object-fit: contain;
+
+        @include respond(tab-port) {
+            max-height: 7rem;
+        }
+
+        @include respond(phone) {
+            max-height: 5rem;
+        }
+    }
+
+    &__content {
+        width: 100%;
+        padding: 8rem 0;
+        background-color: $vermelho-escuro;
+        color: white;
+
+        @include respond(phone) {
+            padding: 6rem 0;
+        }
+    }
+
+    &__content-inner {
+        width: min(60%, 88rem);
+        margin: 0 auto;
+        font-size: 1.8rem;
+        line-height: 3.2rem;
+
+        @include respond(tab-port) {
+            width: min(75%, 72rem);
+        }
+
+        @include respond(phone) {
+            width: 90%;
+            font-size: 1.6rem;
+            line-height: 2.8rem;
+        }
+
+        p {
+            margin-bottom: 1.6rem;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            margin: 2.4rem 0;
+        }
+    }
+
+    &__gallery {
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        background-color: $azul-escuro;
+        padding: 6rem 0;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        @include respond(tab-port) {
+            padding: 5rem 0;
+        }
+
+        @include respond(phone) {
+            padding: 4rem 0;
+        }
+
+        &::before,
+        &::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 12rem;
+            pointer-events: none;
+            z-index: 2;
+
+            @include respond(phone) {
+                width: 6rem;
+            }
+        }
+
+        &::before {
+            left: 0;
+            background: linear-gradient(90deg, $azul-escuro 0%, rgba(5, 9, 46, 0) 100%);
+        }
+
+        &::after {
+            right: 0;
+            background: linear-gradient(-90deg, $azul-escuro 0%, rgba(5, 9, 46, 0) 100%);
+        }
+    }
+
+    &__gallery-viewport {
+        position: relative;
+        width: min(90vw, 140rem);
+        overflow: hidden;
+    }
+
+    &__gallery-track {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        height: 100%;
+    }
+
+    &__gallery-item {
+        flex: 0 0 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 90vh;
+
+        @include respond(tab-port) {
+            height: 70vh;
+        }
+
+        @include respond(phone) {
+            height: 60vh;
+        }
+    }
+
+    &__gallery-img {
+        max-height: 90vh;
+        width: auto;
+        object-fit: contain;
+        border-radius: 1.6rem;
+        box-shadow: 0 1.6rem 4rem rgba(0, 0, 0, 0.45);
+
+        @include respond(tab-port) {
+            max-height: 70vh;
+        }
+
+        @include respond(phone) {
+            max-height: 60vh;
+        }
+    }
+
+    &__gallery-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(5, 9, 46, 0.6);
+        color: white;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 999px;
+        width: 5.6rem;
+        height: 5.6rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+        padding: 0;
+        z-index: 4;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+
+        @include respond(phone) {
+            width: 4.8rem;
+            height: 4.8rem;
+        }
+    }
+
+    &__gallery-btn--prev {
+        left: 4rem;
+
+        @include respond(phone) {
+            left: 1.6rem;
+        }
+    }
+
+    &__gallery-btn--next {
+        right: 4rem;
+
+        @include respond(phone) {
+            right: 1.6rem;
+        }
+    }
+
+    &__gallery-icon {
+        width: 2.4rem;
+        height: 2.4rem;
+
+        &--left {
+            transform: scaleX(-1);
+        }
+    }
+}
